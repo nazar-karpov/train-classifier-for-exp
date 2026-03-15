@@ -98,7 +98,7 @@ def copy_paths(paths: list[Path], dst_dir: Path, prefix: str = "") -> int:
     return len(paths)
 
 
-SYNTH_RATIOS: list[float] = [0.5, 1.0, 2.0]
+SYNTH_RATIOS: list[float] = [0.5, 1.0, 2.0, 4.0, 10.0, 20.0]
 
 
 def ratio_to_name(ratio: float) -> str:
